@@ -1,0 +1,1 @@
+source_file,invoice_no,date,vendor,customer,currency,subtotal,tax,total,status\ninvoice_1.pdf,INV-2026-104,2026-11-18,Northstar Office Supplies,Acme Studio,INR,12500,2250,14750,OK\ninvoice_2.pdf,INV-2026-105,2026-11-20,Brightline IT Services,Acme Studio,INR,18000,3240,21240,OK\ninvoice_3.pdf,INV-2026-106,2026-11-22,Metro Packaging Co.,Acme Studio,INR,7600,1368,8968,OK\n
